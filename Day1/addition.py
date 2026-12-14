@@ -1,4 +1,6 @@
-no1 = 10;
-no2 = 20;
-result = no1 + no2 ;
-print("Sum = ",result);
+no1 = input("Enter first number ");
+no2 = input("Enter second number ");
+
+result = int(no1)+int(no2);
+
+print(result)
