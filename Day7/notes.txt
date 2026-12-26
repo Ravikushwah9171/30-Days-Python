@@ -1,0 +1,19 @@
+Comprehnsions ---
+
+A comprehnsions builds a new list in one 
+
+
+def square(n):
+    return n*n
+print(square(2))
+
+
+square = lambda n: n*n
+print(square(2))
+
+aoc = lambda r: 2*r*3.14
+print(aoc(5))
+
+
+area_of_rectangle = lambda l,b: l*b
+print(area_of_rectangle(2,4))
