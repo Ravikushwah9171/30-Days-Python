@@ -1,0 +1,42 @@
+how to open Folder in VS Code
+
+Open Folder > Address Bar > Type CMD > Command Prompt > Code .
+
+How to print in python 
+
+print("Welcome");
+
+Run ->  python  hello.py
+
+Variable
+
+ a=10;   int
+ b=3.4;  float
+ name ="raj";  string
+
+ Rules :
+ 1. Single Word    -   name, age, dob
+ 2. two word       -   first_name
+ 3. camel notation -   firstName 
+ 4. word + number  -   name1 
+                       NAME 
+.............................................
+
+Name
+Email
+mobile
+city 
+
+How to take input
+
+name = input("Enter your name")
+
+How to print
+print("My Name is = ",name,email,mobile,city);
+
+
+Datatypes:
+int            0 -9 
+float          33.4
+str            "Welcome" 
+bool           true/false
